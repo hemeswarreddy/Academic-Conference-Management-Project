@@ -1,0 +1,97 @@
+.conference-wrapper {
+  display: flex;
+  gap: 40px;
+  padding: 30px;
+}
+
+.form-section, .display-section {
+  flex: 1;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.conf-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.conf-form input,
+.conf-form textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 12px;
+  border: none;
+  background: #0077ff;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #005fcc;
+}
+
+.created-card {
+  background: #f5f7ff;
+  padding: 20px;
+  border-left: 5px solid #0077ff;
+  border-radius: 8px;
+}
+
+/* Dark Mode */
+body.dark-mode .form-section,
+body.dark-mode .display-section {
+  background: #2d3748;
+  color: #e0e0e0;
+}
+
+body.dark-mode .conf-form input,
+body.dark-mode .conf-form textarea {
+  background: #1a202c;
+  border-color: #4a5568;
+  color: #e0e0e0;
+}
+
+body.dark-mode .created-card {
+  background: #1a202c;
+  color: #e0e0e0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .conference-wrapper {
+    flex-direction: column;
+    gap: 20px;
+    padding: 15px;
+  }
+  
+  .form-section, .display-section {
+    padding: 20px;
+  }
+  
+  .conf-form input,
+  .conf-form textarea {
+    font-size: 14px;
+    padding: 8px;
+  }
+  
+  button {
+    padding: 10px;
+    font-size: 14px;
+  }
+  
+  .created-card {
+    padding: 15px;
+  }
+}

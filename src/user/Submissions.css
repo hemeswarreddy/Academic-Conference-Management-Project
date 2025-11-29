@@ -1,0 +1,90 @@
+.page {
+  width: 100%;
+}
+
+.page h1 {
+  margin-bottom: 30px;
+  color: #222;
+  font-size: 2rem;
+}
+
+.submission-form {
+  max-width: 600px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.submit-btn {
+  background: #0077ff;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.submit-btn:hover {
+  background: #005fcc;
+}
+
+/* Dark Mode */
+body.dark-mode .page h1 {
+  color: #e0e0e0;
+}
+
+body.dark-mode .submission-form {
+  background: #2d3748;
+}
+
+body.dark-mode .form-group label {
+  color: #e0e0e0;
+}
+
+body.dark-mode .form-group input,
+body.dark-mode .form-group textarea {
+  background: #1a202c;
+  border-color: #4a5568;
+  color: #e0e0e0;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .page h1 {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+  
+  .submission-form {
+    padding: 20px;
+  }
+}

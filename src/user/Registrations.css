@@ -1,0 +1,124 @@
+.page {
+  width: 100%;
+}
+
+.page h1 {
+  margin-bottom: 30px;
+  color: #222;
+  font-size: 2rem;
+}
+
+.section {
+  margin-bottom: 40px;
+}
+
+.section h2 {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 1.5rem;
+}
+
+.conferences-list,
+.registrations-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.conference-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+  border-left: 4px solid #0077ff;
+}
+
+.conference-card h3 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.conference-card p {
+  margin-bottom: 8px;
+  color: #666;
+}
+
+.register-btn {
+  background: #28a745;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.register-btn:hover {
+  background: #218838;
+}
+
+.registered-btn {
+  background: #6c757d;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: not-allowed;
+  margin-top: 10px;
+}
+
+.registration-item {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 6px;
+  border-left: 4px solid #28a745;
+}
+
+.registration-item h4 {
+  margin-bottom: 5px;
+  color: #333;
+}
+
+/* Dark Mode */
+body.dark-mode .page h1,
+body.dark-mode .section h2 {
+  color: #e0e0e0;
+}
+
+body.dark-mode .conference-card {
+  background: #2d3748;
+  color: #e0e0e0;
+}
+
+body.dark-mode .conference-card h3 {
+  color: #e0e0e0;
+}
+
+body.dark-mode .conference-card p {
+  color: #cbd5e0;
+}
+
+body.dark-mode .registration-item {
+  background: #2d3748;
+  color: #e0e0e0;
+}
+
+body.dark-mode .registration-item h4 {
+  color: #e0e0e0;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .page h1 {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+  
+  .section h2 {
+    font-size: 1.3rem;
+  }
+  
+  .conference-card {
+    padding: 15px;
+  }
+}

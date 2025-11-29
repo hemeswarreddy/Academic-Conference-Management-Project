@@ -1,0 +1,123 @@
+.page {
+  width: 100%;
+}
+
+.page h1 {
+  margin-bottom: 30px;
+  color: #222;
+  font-size: 2rem;
+}
+
+.marks-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.marks-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+  border-left: 4px solid #0077ff;
+}
+
+.marks-card h3 {
+  margin-bottom: 10px;
+  color: #333;
+  font-size: 1.3rem;
+}
+
+.marks-display {
+  margin-top: 15px;
+}
+
+.marks-awarded {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.marks-label {
+  font-weight: 500;
+  color: #333;
+}
+
+.marks-value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #28a745;
+}
+
+.marks-bar {
+  width: 100%;
+  height: 8px;
+  background: #e9ecef;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.marks-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #28a745, #20c997);
+  transition: width 0.3s ease;
+}
+
+.marks-pending {
+  text-align: center;
+  padding: 20px;
+}
+
+.pending-label {
+  color: #ffc107;
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+
+.no-submissions {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+}
+
+/* Dark Mode */
+body.dark-mode .page h1 {
+  color: #e0e0e0;
+}
+
+body.dark-mode .marks-card {
+  background: #2d3748;
+  color: #e0e0e0;
+}
+
+body.dark-mode .marks-card h3 {
+  color: #e0e0e0;
+}
+
+body.dark-mode .marks-label {
+  color: #e0e0e0;
+}
+
+body.dark-mode .marks-bar {
+  background: #4a5568;
+}
+
+body.dark-mode .no-submissions {
+  color: #cbd5e0;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .page h1 {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+  
+  .marks-card {
+    padding: 20px;
+  }
+  
+  .marks-value {
+    font-size: 1.3rem;
+  }
+}
